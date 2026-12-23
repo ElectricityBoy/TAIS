@@ -1,0 +1,21 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated databases & extracted data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/**/*.parquet
+
+# Superpowers SDD scratch workspace
+.superpowers/
