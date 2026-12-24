@@ -10,12 +10,16 @@ dist/
 .venv/
 venv/
 
-# Generated databases & extracted data
+# Generated databases, logs, reports & extracted data
 data/*.db
 data/*.db-shm
 data/*.db-wal
 data/*.db-journal
 data/**/*.parquet
+data/parquet/
+data/dev_parquet/
+data/logs/
+data/reports/
 
 # Superpowers SDD scratch workspace
 .superpowers/
